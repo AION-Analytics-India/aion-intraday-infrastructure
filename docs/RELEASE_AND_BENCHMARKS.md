@@ -5,7 +5,7 @@ Status cutoff: 12 November 2026. Public evaluation summary, not a production ser
 ## Current evidence
 
 - Published standalone IMI event/sector analysis exists at POST /v1/analyze, subject to separate plan entitlements.
-- An internal separate processing prototype reported successful synthetic adapters and bounded windowed processing tests.
+- The current [Infrastructure page](https://aionanalytics.in/infrastructure) reports a passed isolated capacity test. That bounded test is not acceptance of the complete customer deployment.
 - Sustained full-engine customer throughput is not certified by currently available public evidence. Component tests and observed input traffic are different from completed processing and customer delivery.
 - Narrow internal component benchmarks exist but are deliberately not reproduced in this public repository. They do not represent a customer-level service guarantee.
 - Benchmark harnesses, parameter settings, internal timing details and source artifacts remain private.
@@ -13,7 +13,7 @@ Status cutoff: 12 November 2026. Public evaluation summary, not a production ser
 
 ## Measurement boundaries
 
-Component CPU times are not elapsed client times. Decision gate times are not input-to-client signal times. Neither 229 observed producer ticks/sec nor a synthetic stream test establishes that the complete scanner/strategy/delivery path has completed that rate sustainably.
+Component CPU times are not elapsed client times. Decision gate times are not input-to-client signal times. An isolated capacity test does not establish sustained full-engine customer delivery, tenant isolation or end-to-end latency.
 
 The proposed dedicated WebSocket objective of p99 < 100 ms and the REST objective of p99 < 500 ms are design targets only. Customer-specific guarantees require measured topology, documented clocks and percentiles, an accepted test cohort and a signed service schedule.
 

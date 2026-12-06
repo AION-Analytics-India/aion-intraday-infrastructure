@@ -35,3 +35,7 @@ No raw tick records, exchange order books or market-data samples will be publish
 - Unknown or invalid conditions must have explicit refusal or unavailable semantics.
 - A developer key for IMI is not entitlement to an institutional stream or a customer broker connection.
 - All outputs are limited by the input and derived-data rights established for the customer and use case.
+
+## JSON and text reports for standalone IMI
+
+The [current IMI product page](https://aionanalytics.in/models/indian-market-intelligence) documents `output_format: "json"` (default) or `output_format: "text"` on the REST request. Text success responses use `text/plain; charset=utf-8`; errors remain JSON. The same analysis and quota apply. Current key availability and plans: <https://aionanalytics.in/apis>. This does not grant any proposed institutional endpoint.
