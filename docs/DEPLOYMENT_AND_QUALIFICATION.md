@@ -7,7 +7,7 @@
 3. **Intraday IMI:** Proposed licensed live-news ingestion, event interpretation and streaming.
 4. **Live Edge:** Proposed integration of an approved Edge gate with permitted customer workflows.
 5. **White-Box:** Processed Greeks/indicators; client retains own proprietary strategy detector and may request a co-located second gate.
-6. **Full Engine:** Rust compute, five public strategy family categories, Edge Heuristics, native ML and an authorized signal stream.
+6. **Full Engine:** AION's proprietary analytical modules and an authorized analytical-output stream.
 
 ## Deployment options
 
@@ -23,7 +23,7 @@ The customer supplies entity documentation, professional use-case description, v
 
 ## Commercial language
 
-The proposed INR 500,000/month Full Engine baseline and the proposed INR 249,000/month institutional IMI entry price are indicative and non-orderable. One-time integration work, tenant compute, support and external licensed data costs may be additional. Full pricing and SLAs require a signed agreement.
+Full Engine and institutional IMI arrangements are proposed, non-orderable and priced only by custom quotation (see <https://aionanalytics.in/infrastructure>). One-time integration work, tenant compute, support and external licensed data costs may be additional. Full pricing and SLAs require a signed agreement.
 
 ## Responsibility allocation
 

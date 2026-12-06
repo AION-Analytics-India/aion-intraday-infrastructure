@@ -12,32 +12,28 @@
 
 AION is engineering a bounded pipeline that turns **customer-authorized market inputs** into processed indicators, Greeks, strategy candidates, risk-gated analytical outputs and source-aware evidence. Clients consume approved outputs rather than AION redistributing exchange ticks.
 
-The system combines input normalization, a Rust compute layer, five planned proprietary strategy families, Edge Heuristics, a native Edge ML stage, rights checks, and institutional delivery controls. These are distinct modules with independent readiness gates. The complete leased system has not yet been certified end to end.
+The system combines input normalization, proprietary analytical modules, Edge assessment, rights checks and institutional delivery controls. These are distinct modules with independent readiness gates; their internal design is not published. The complete leased system has not yet been certified end to end.
 
 **Why this matters:** Professional quant and technology teams can evaluate a modular, controlled institutional stack without designing every data adapter, analytical interface and delivery component themselves. AION combines multiple specialized systems and contract-level boundaries; it does not claim that the full commercial lease is already certified, live or failure-free. Pricing and rights depend on approved modules and deployment topology.
 
 ## Architecture at a glance
 
-![Full Engine analytical flow](assets/architecture/full-engine-flow.svg)
+![Authorized input and output boundary](assets/architecture/data-boundary.svg)
 
-*Target Full Engine flow. Shows process boundaries, not a certified latency path or released endpoint.*
-
-![Institutional module routes](assets/architecture/endpoint-routes.svg)
-
-*Routes are labelled by their published or proposed status. Naming an interface does not make it live.*
+*Target input and output boundary. Shows contract boundaries, not a certified latency path or released endpoint.*
 
 ### Six commercial pathways
 
 | Path | Intended service | Commercial status |
 | --- | --- | --- |
-| Standalone IMI | REST news/event intelligence from customer-supplied headlines | Published separately; Builder INR 999/month, Professional INR 4,999/month, subject to current marketplace entitlements |
+| Standalone IMI | REST news/event intelligence from customer-supplied headlines | Published separately; current plans at <https://aionanalytics.in/apis> |
 | Historical Edge | Authorized historical Edge replay | Proposed; part of Professional / Quant Research concept |
-| Intraday IMI | Licensed event capture, real-time interpretation and bounded streaming | Proposed institutional service; from INR 249,000/month indicative |
+| Intraday IMI | Licensed event capture, real-time interpretation and bounded streaming | Proposed institutional service; custom quotation |
 | Live Edge | Risk and edge evaluation for approved customer workflows | Existing index-option Edge REST product is separate; new institutional live integration is proposed |
-| White-Box Lease | Processed Greeks and indicators, plus optional Edge second gate, with customer-owned strategy | Proposed, custom quotation |
-| Full Engine Lease | Rust compute, five strategy families, Heuristics, native ML, approved signal delivery | Proposed baseline INR 500,000/month; indices and three commodity categories subject to acceptance |
+| White-Box Lease | Processed Greeks and indicators, plus optional Edge assessment, with customer-owned strategy | Proposed, custom quotation |
+| Full Engine Lease | AION's proprietary analytical modules and approved analytical-output delivery | Proposed, custom quotation; indices and three commodity categories subject to acceptance |
 
-These are different commercial and technical contracts, not six current production feeds. All prices are subject to current published plans or a signed custom agreement; custom pricing is not an online purchase entitlement.
+These are different commercial and technical contracts, not six current production feeds. Published plans are listed at <https://aionanalytics.in/apis>; institutional arrangements are described at <https://aionanalytics.in/infrastructure> and priced only in a signed custom agreement, which is not an online purchase entitlement.
 
 ## Public capability map (no proprietary methods)
 
@@ -45,30 +41,16 @@ These are different commercial and technical contracts, not six current producti
 | --- | --- | --- |
 | Customer source adapter | Ingests only independently authorized feeds and events | No resale or public redistribution of source market data |
 | Normalization | Maintains instrument identity, source timestamps and validity | Missing, stale and nonfinite inputs must remain visible |
-| Rust compute | Computes supported Greeks and indicators on permitted inputs | Formulae, internal optimizations and thresholds are not disclosed |
-| Strategy families S1-S5 | Evaluate distinct intraday patterns | Public categories only; exact internal mapping must be confirmed before contract |
-| Edge Heuristics | Applies a separate candidate review gate | No public disclosure of parameters or rules |
-| Native Edge ML | Adds a bounded second assessment stage | No model weights or internal inference details |
+| Analytical computation | Computes supported Greeks and indicators on permitted inputs | Formulae, optimizations and thresholds are not disclosed |
+| Proprietary analytical modules | Produce analytical assessments for approved workflows | Design, parameters, weights and ordering are not disclosed |
 | Rights and tenant controls | Enforce entitlement, output scope, revocation and isolation | Commercial tenant isolation requires deployment acceptance |
 | REST / WebSocket delivery | Delivers approved derived information and versioned evidence | Proposed institutional streams are not active public endpoints |
-
-### Strategy families, public taxonomy
-
-1. **S1 - Intraday Momentum:** Trend continuation.
-2. **S2 - Mean Reversion:** Fading extremes.
-3. **S3 - Volatility Breakout:** Trading range expansion.
-4. **S4 - Greeks Scalping:** Delta, Gamma and Theta driven options analysis.
-5. **S5 - Event-Driven:** Earnings, macro releases and order-flow context.
-
-The categories above are the founder-approved proposed public taxonomy. This page does not establish a verified one-to-one mapping to internal strategy IDs or validate availability for each instrument. Per-tenant family enablement and weighting remain proposed contractual configuration features.
 
 ## White-Box leasing
 
 **Keep your own detector and strategy source private.** An approved White-Box deployment would provide processed Greeks, indicators and optional Edge evaluation while your proprietary detector remains in your environment.
 
-![White-Box boundary](assets/architecture/white-box-flow.svg)
-
-The optional second gate receives only contractually defined candidate attributes. It is not a zero-knowledge protocol and should not be described as revealing no information whatsoever.
+The optional Edge assessment receives only contractually defined candidate attributes. It is not a zero-knowledge protocol and should not be described as revealing no information whatsoever.
 
 For latency-sensitive use, a public REST round trip cannot be assumed to meet a sub-10 ms requirement. BYOC or on-premises co-location is a deployment option to test, not a currently certified performance guarantee.
 
@@ -84,23 +66,17 @@ For latency-sensitive use, a public REST round trip cannot be assumed to meet a 
 
 No arrangement grants title to the engine's source code, strategy logic, weights, market data or customer brokerage account. Exact custody, support access, encryption, audit logging, incident response and retention controls must be written into the customer agreement.
 
-![Tenant separation target](assets/architecture/tenant-isolation.svg)
-
 ## API map and release status
 
-| Method and path | Purpose | Status |
+| Interface | Purpose | Status |
 | --- | --- | --- |
 | `POST /v1/analyze` | Customer-supplied news headline to event/sector analysis | Published standalone IMI API; see official product docs |
-| `WSS /v1/signals/execute` | Approved Full Engine signal stream after strategy and Edge gates | Proposed only; route does not place broker orders |
-| `WSS /v1/stream/greeks` | Dedicated stream of licensed, processed Greeks and indicators | Proposed only |
-| `REST /v1/edge/evaluate` | Candidate reviewed by Edge Heuristics and native ML | Proposed only; not the existing public Edge snapshot/predict API |
-| `REST /v1/edge/historical` | Reproducible licensed Edge replay | Proposed only |
+| Existing Edge Engine REST API | Index-option edge readings | Published separately; see <https://aionanalytics.in/models/edge-engine> |
+| Institutional streams and replay | Processed Greeks/indicators, approved analytical outputs, historical replay | Proposed only; interfaces are defined only in a signed contract and none places broker orders |
 
-Do not construct a WebSocket hostname from this table or assume any new route is accessible. Authentication, rate limits, schemas, reconnect semantics and service levels require a signed product-specific contract. See [the public contract summary](docs/API_AND_STATUS.md).
+Do not assume any proposed interface is accessible. Authentication, rate limits, schemas, reconnect semantics and service levels require a signed product-specific contract. See [the public contract summary](docs/API_AND_STATUS.md).
 
 ## What the diagrams establish
-
-![Authorized input and output boundary](assets/architecture/data-boundary.svg)
 
 ![Customer onboarding and release gates](assets/architecture/onboarding-gates.svg)
 
@@ -108,7 +84,7 @@ These diagrams describe the intended control and data flow. They are not archite
 
 ## Engineering and performance disclosure
 
-AION's intraday work combines Rust-based analytical computation, independent research components, regulated-use boundaries and planned institutional delivery. Internal component and synthetic tests are not evidence of customer-level end-to-end throughput, guaranteed availability or live service capacity.
+AION's intraday work combines analytical computation, independent research components, regulated-use boundaries and planned institutional delivery. Internal component and synthetic tests are not evidence of customer-level end-to-end throughput, guaranteed availability or live service capacity.
 
 For a proposed institutional deployment, AION and the customer must agree on a documented test workload, source rights, deployment location, recovery behavior, output contract and latency measurement points. No production latency or throughput guarantee is advertised here. Any service level is effective only after an accepted benchmark and a signed Institutional SLA.
 
@@ -142,7 +118,7 @@ No representation is made that any proposed module or interface is approved by S
 
 ## Areas of professional application
 
-The documented platform direction covers institutional financial technology, quantitative research infrastructure, intraday options analytics, derivatives and Greeks processing, market event intelligence, event-to-sector APIs, algorithmic trading risk controls, licensed signal interfaces, historical strategy evaluation, managed analytics, low-latency system design, dedicated WebSocket delivery, REST integration, multi-tenant access control and private-cloud deployment. These terms describe application domains, not claims of universal support, exchange approvals or currently available endpoints.
+The documented platform direction covers institutional financial technology, quantitative research infrastructure, intraday options analytics, derivatives and Greeks processing, market event intelligence, event-to-sector APIs, risk controls for institutional algorithmic-trading integrations, licensed analytical-output interfaces, historical strategy evaluation, managed analytics, low-latency system design, dedicated WebSocket delivery, REST integration, multi-tenant access control and private-cloud deployment. These terms describe application domains, not claims of universal support, exchange approvals or currently available endpoints.
 
 ## Commercial contact
 
@@ -154,6 +130,6 @@ Website: [aionanalytics.in](https://aionanalytics.in)
 
 This repository is documentation-only. It intentionally contains no source code, strategy formulas, model weights, credential material, actual raw market ticks, licensed feed samples or client data. The proprietary engine and any associated intellectual property are not licensed by this documentation. Specific technology rights and commercialization permissions depend on the applicable ownership and licensing arrangements.
 
-The materials are for technical evaluation and product discussion only. No license to code, trademarks, market data, market-data redistribution, advice or live execution is granted. All rights reserved except where an express written license states otherwise.
+**Licence scope:** this repository has no open-source licence; its documentation is published for reading and evaluation. The hosted services, engine, models, weights and methodology are not licensed. The materials are for technical evaluation and product discussion only. No license to code, trademarks, market data, market-data redistribution, advice or live execution is granted. All rights reserved except where an express written license states otherwise.
 
 Last reviewed: 12 November 2026. Statements labelled proposed are not declarations of generally available service.

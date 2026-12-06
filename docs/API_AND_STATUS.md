@@ -5,10 +5,7 @@ This document separates published APIs from target institutional contract names.
 | Path | Purpose | Release state |
 | --- | --- | --- |
 | `POST /v1/analyze` | Standalone IMI event and sector analysis, using the caller's own permitted headline | Published, with separate entitlement and X-API-Key |
-| `WSS /v1/signals/execute` | Full Engine eligible signal stream | Proposed, not publicly available; this name does not indicate brokerage order execution |
-| `WSS /v1/stream/greeks` | White-Box approved processed Greeks/indicator stream | Proposed, not publicly available |
-| `REST /v1/edge/evaluate` | Candidate-to-Edge Heuristics and ML review | Proposed, not publicly available |
-| `REST /v1/edge/historical` | Historic Edge replay from licensed recordings | Proposed, not publicly available |
+| Institutional streams and replay (processed Greeks/indicators, approved analytical outputs, historical replay) | Proposed institutional interfaces | Proposed, not publicly available; defined only in a signed contract and not brokerage order execution |
 
 ## Existing IMI REST contract
 
