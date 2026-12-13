@@ -4,7 +4,7 @@
 
 [Institutional enquiries](https://aionanalytics.in/contact) | [AION Analytics](https://aionanalytics.in) | [Published IMI API](https://aionanalytics.in/models/indian-market-intelligence) | [Edge Engine](https://aionanalytics.in/models/edge-engine)
 
-> **Access:** For professional developers, eligible institutional technology teams, and verified SEBI-registered Research Analysts (RAs) and Investment Advisers (IAs), subject to use-case review, source licensing, entitlement checks and contract. **Not a retail product.** This repository contains public capability documentation, not executable engine source code.
+> **Access:** For professional developers, eligible institutional technology teams, and Research Analysts (RAs) and Investment Advisers (IAs) with verified SEBI registration, subject to use-case review, source licensing, entitlement checks and contract. **Not a retail product.** This repository contains public capability documentation, not executable engine source code.
 >
 > **Service readiness:** The independent leasing platform, full signal stream, White-Box stream and private deployment options are proposed and release-gated. They are not represented as active or generally orderable production services. Existing standalone IMI is separately published.
 

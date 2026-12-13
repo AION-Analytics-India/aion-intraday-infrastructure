@@ -15,7 +15,7 @@ Non-display information: https://www.nseindia.com/static/market-data/non-display
 
 ## Intended professional access
 
-The institutional leasing service is not a consumer product. It is evaluated for professional developers, eligible technology integrators, verified SEBI-registered Research Analysts and Investment Advisers and authorized institutional or broker technology teams. AION may require evidence of registrations, entity identity, use case, data-source agreements and relevant permissions.
+The institutional leasing service is not a consumer product. It is evaluated for professional developers, eligible technology integrators, Research Analysts and Investment Advisers with verified SEBI registration and authorized institutional or broker technology teams. AION may require evidence of registrations, entity identity, use case, data-source agreements and relevant permissions.
 
 Developer access to the separately published standalone IMI API does not grant institutional signal delivery, broker access, trading rights or reseller status. Verification of SEBI registration is not blanket permission to give research, advice or algorithmic trading services through AION.
 
